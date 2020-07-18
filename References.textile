@@ -1,0 +1,85 @@
+
+[1]  http://www.fundaciondelcorazon.com/riesgo-enfermedades-cardiovasculares.html
+
+[2] http://alianzadelaarritmia.org/nace-la-alianza-de-la-arritmia-organizacion-que-pone-en-comun-a-pacientes-y-profesionales-de-la-salud-para-analizar-necesidades-y-proponer-iniciativas-que-mejoren-su-diagnostico-y-tratamiento/
+
+[3] Encuesta de morbilidad hospitalaria 2015. http://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176778&menu=ultiDatos&idp=1254735573175
+
+[4] Graham KC, Cvach M. Monitor alarm fatigue: standardizing use of physiological monitors and decreasing nuisance alarms. Am J Crit Care. 2010;19(1):28-34.
+ [5] Chambrin MC. Review: Alarms in the intensive care unit: how can the number of false alarms be reduced? Critical Care. 2001 Aug; 5(4):184-8. Epub 2001 May 23.
+[6] Meyer TJ, Eveloff SE, Bauer MS, Schwartz WA, Hill NS, Millman RP. Adverse environmental conditions in the respiratory and medical ICU settings. Chest. 1994 Apr; 105(4), 1211-16.
+[7] Parthasarathy S, Tobin MJ. Sleep in the intensive care unit. Intensive Care Med. 2004 Feb; 30(2), 197-206.
+[8] Johnson AN. Neonatal response to control of noise inside the incubator. Pediatr Nurs. 2001 Nov-Dec; 27(6), 600-5.
+[9] Slevin M, Farrington N, Duffy G, Daly L, Murphy JF. Altering the NICU and measuring infants' responses. Acta Paediatr. 2000 May; 89(5), 577-81.	
+[10] I. Hagerman, G. Rasmanis, V. Blomkvist, R. Ulrich, C.A. Eriksen, T. Theorell, Influence of intensive coronary care acoustics on the quality of care and physiological state of patients, Int J Cardiol, 98 (2)\ (2005), pp. 267-270 Feb 15
+[11]Donchin Y, Seagull FJ. The hostile environment of the intensive care unit. Curr Opin Crit Care. 2002 Aug;8(4):316-20.
+
+[12] A.J. Cropp, L.A. Woods, D. Raney, D.L. Bredle, Name that tone. The proliferation of alarms in the intensive care unit. Chest, 105 (4) (1994), pp. 1217-1220 Apr
+
+[13] Real Academia Española: http://dle.rae.es/?id=DanWpmR
+[14] Fundación española de cardiología. Descubre tu corazón. ¿Qué es y cómo funciona? http://www.fundaciondelcorazon.com. (Fecha de consulta: 28/11/08.)
+[15] Ganong, W. F. «El corazón considerado como una bomba». En W. F. ganong. Fisiología médica. México, D. F.: El Manual Moderno, 2002, 613-624. 
+ [16]Guyton A. Hall E. “Tratado de Fisiología Médica”. Novena Edición. Mc Graw Hill
+[17] Fletcher,G.F.,etal., “ Exercise Standards; A Statement for Healthcare Professionals from the American Heart Association, ” Circulation , Vol. 91, 2001, p. 580.
+[17.1] O’Rourke MF, Kelly RP, Aviolo, AP. The arterial pulse. Lea & Febiger, Malvern, PA, 1992.
+[18] Sociedad Española de cardiología. «Sección de Electrofisiología y Arritmias». http://www.secardiologia.es/arritmias/main.asp?w=1536. (Fecha de consulta: 28/11/08.)
+[19] http://www.fundaciondelcorazon.com/informacion-para-pacientes/enfermedades-cardiovasculares/arritmias.html
+[20] Clifford, GD. Linear filtering methods. In: Clifford, GD.; Azuaje, F.; McSharry, PE., editors. Advanced Methods and Tools for ECG Data Analysis. chapter 5. Norwood, MA: Artech House; 2006.
+[21] Braunwald: Tratado de cardiologia: Texto de medicina cardiovascular. 10ª Edición.
+[22] Fletcher,G.F.,etal., “ Exercise Standards; A Statement for Healthcare Professionals from the American Heart Association, ” Circulation , Vol. 91, 2001, p. 580
+[23]http://www.monografias.com/trabajos102/experimentacion-bases-datos-senales-cardiologicas-recursos-physionet/experimentacion-bases-datos-senales-cardiologicas-recursos-physionet.shtml
+[24] Clifford G D, Silva I, Moody B, Li Q, Kella D, Shahin A, Kooistra T, Perry D and Mark R G 2015 The PhysioNet / Computing in Cardiology Challenge 2015: reducing false arrhythmia alarms in the ICU Computing in Cardiology pp 273–6
+[25] https://physionet.org/physiobank/database/challenge/2015/
+
+[26] Silva, I, Moody, G. "An Open-source Toolbox for Analysing and Processing PhysioNet Databases in MATLAB and Octave." Journal of Open Research Software 2(1):e27 [http://dx.doi.org/10.5334/jors.bi] ; 2014 (September 24).
+
+Goldberger AL, Amaral LAN, Glass L, Hausdorff JM, Ivanov PCh, Mark RG, Mietus JE, Moody GB, Peng CK, Stanley HE. "PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals." Circulation 101(23):e215-e220 [http://circ.ahajournals.org/content/101/23/e215.full]; 2000 (June 13). PMID: 10851218; doi: 10.1161/01.CIR.101.23.e215
+
+[26.1]  https://www.physionet.org/physiobank/database/afdb/
+
+[27] Mäkivirta A, Koski E, Kari A and Sukuvaara T 1991 The median filter as a preprocessor for a patient monitor limit alarm system in intensive care Comput. Methods Prog. Biomed. 34 139–44
+[28] Borowski M, Siebig S, Wrede C and Imhoff M 2011 Reducing false alarms of intensive care online- monitoring systems: an evaluation of two signal extraction algorithms Comput. Math. Methods Med. 2011 1–11
+[29] Sayadi O and Shamsollahi M B 2011 Life-threatening arrhythmia verification in ICU patients using the joint cardiovascular dynamical model and a bayesian filter IEEE Trans. Biomed. Eng. 58 2748–57
+[30] Clifford G, Aboukhalil A, Sun J, Zong W, Janz B, Moody G and Mark R 2006 Using the blood pressure waveform to reduce critical false ECG alarms Computers in Cardiology pp 829–32
+[31] Aboukhalil A, Nielsen L, Saeed M, Mark R G and Clifford G D 2008 Reducing false alarm rates for critical arrhythmias using the arterial blood pressure waveform J. Biomed. Inform. 41 442–51
+[32] Deshmane A V 2009 False arrhythmia alarm suppression using ecg, abp, and photoplethysmogram Master’s Thesis Massachusetts Institute of Technology
+[33] Behar J, Oster J, Li Q and Clifford G D 2013 ECG signal quality during arrhythmia and its application to false alarm reduction IEEE Trans. Biomed. Eng. 60 1660–6
+[34] Li Q, Mark R G and Clifford G D 2008 Robust heart rate estimation from multiple asynchronous noisy sources using signal quality indices and a Kalman filter Physiol. Meas. 29 15–32
+[35] Hoog Antink C and Leonhardt S 2015 Reducing false arrhythmia alarms using robust interval estimation and machine learning Computing in Cardiology pp 285–8
+[36] Kalidas V and Tamil L 2015 Enhancing accuracy of arrhythmia classification by combining logical and machine learning techniques Computing in Cardiology pp 733–6
+[37]Couto P, Ramalho R and Rodrigues R 2015 Suppression of false arrhythmia alarms using ECG and pulsatile waveforms Computing in Cardiology pp 749–52
+[38] Daluwatte C, Johannesen L, Vicente J, Scully C G, Galeotti L and Strauss D G 2015 Heartbeat fusion algorithm to reduce false alarms for arrhythmias Computing in Cardiology pp 745–8
+[39] Krasteva V, Jekova I, Leber R, Schmid R and Abächerli R 2015 Validation of arrhythmia detection library on bedside monitor data for triggering alarms in intensive care Computing in Cardiology pp 737–40
+[40] Zong W 2015 Reduction of false critical ECG alarms using waveform features of arterial blood pressure and / or photoplethysmogram signals Computing in Cardiology pp 289–92
+[41] Plesinger F, Klimes P, Halamek J and Jurak P 2015 False alarms in intensive care unit monitors: detection of life-threatening arrhythmias using elementary algebra, descriptive statistics and fuzzy logic Computing in Cardiology pp 281–4
+[42] Fallet S, Yazdani S and Vesin J M 2015 A multimodal approach to reduce false arrhythmia alarms in the intensive care unit Computing in Cardiology pp 277–80
+[43] Clifford GD, Behar J, Li Q, Rezek I. Signal quality in- dices and data fusion for determining clinical acceptability of electrocardiograms. Physiological Measurement 2012; 33:1419–1433. ISSN 0967-3334.
+[44] Rooijakkers MJ, Rabotti C, Oei SG, Mischi M. Low- complexity R-peak detection for ambulatory fetal moni- toring. Physiological Measurement 2012;33:1135–1150. ISSN 0967-3334. 
+[45] Sun J, Reisner A, Mark R. A signal abnormality index for arterial blood pressure waveforms. Computers in Cardiol- ogy 2006;13–16. ISSN 02766574. 
+[46] Li Q, Clifford GD. Dynamic time warping and machine learning for signal quality assessment of pulsatile signals. Physiological Measurement 2012;33(9):1491 
+[47]  Behar J, Oster J, Li Q, Clifford GD. ECG signal quality during arrhythmia and its application to false alarm reduc- tion. IEEE Transactions on Biomedical Engineering 2013; 60(6):1660–1666. ISSN 00189294. 
+[48]  Jalalirad A, Tjalkens T. Using a penalized maximum likeli- hood model for feature selection. IEEE International Work- shop on Machine Learning for Signal Processing 2015;Accepted. 
+[49] Dash S et al.”Automatic Real Time Detection of Atrial Fibrillation.” Annals of Biomedical Engineering.” 2009.
+[50] Rooijakkers MJ, Rabotti C, Oei SG, Mischi M. Low- complexity R-peak detection for ambulatory fetal moni- toring. Physiological Measurement 2012;33:1135–1150. ISSN 0967-3334. 
+[51] Pan J and Tompkins W J 1985 A real-time QRS detection algorithm IEEE Trans. Biomed. Eng. 32 230–6 Peters M, Crowe J, Piri J F, Quartero H, Hayes-Gill B, James D, Stinstra J and Shakespeare S 2001 Monitoring the fetal heart non-invasively: a review of methods J. Perinat. Med. 29 408–16
+[52] Zong W, Heldt T, Moody G, Mark R. An open-source algorithm to detect onset of arterial blood pressure pulses. Computers in Cardiology 2003; 259–262. ISSN 0276-6547. 
+[53] LynnPA.Online digital filter for biological signals: some fast designs for a small computer. Med Biol Eng Comput 1977; 15:534-540.
+[54] Sun J, Reisner A, Mark R. A signal abnormality index for arterial blood pressure waveforms. Computers in Cardiol- ogy 2006;13–16. ISSN 02766574. 
+[55] Li, Q., and G. D. Clifford. "Dynamic time warping and machine learning for signal quality assessment of pulsatile signals." Physiological measurement 33.9 (2012): 1491.
+[56] Behar J, Oster J, Li Q, Clifford GD. ECG signal quality during arrhythmia and its application to false alarm reduc- tion. IEEE Transactions on Biomedical Engineering 2013; 60(6):1660–1666. ISSN 00189294. 
+[57] Li Q, Mark RG, Clifford GD. Robust heart rate estimation from multiple asynchronous noisy sources using signal quality indices and a Kalman filter. Physiological measurement 2008;29:15–32. ISSN 0967-3334. 
+[58] Murthy VK, Grove TM, Harvey GA, Haywood LJ. Clinical usefulness of ECG frequency spectrum analysis. Computer Application in Medical Care: 1978 Proceedings 1978:610–2.
+[59] Behar J., Oster J., Li Q., Clifford G.D, A Single Channel ECG Quality Metric. Computing in Cardiology (CinC), 2012, –P. 381 – 384. 
+ [60] He T, Clifford GD, Tarassenko L. Application of independent component analysis in removing artefacts from the electrocardiogram. Neural Comput Appl 2006;15:105–16.
+[61] Clifford, GD. Linear filtering methods. In: Clifford, GD.; Azuaje, F.; McSharry, PE., editors. Advanced Methods and Tools for ECG Data Analysis. chapter 5. Norwood, MA: Artech House; 2006.
+
+[62] Dash, S., Chon, K.H., Lu, S. and Raeder, E.A. (2009a) ‘Automatic real time detection of atrial fibrillation’, Annals of Biomedical Engineering, Vol. 37, No. 9, pp.1701–1709.
+[63] Lee, J., Reyes, A., McManus, D., Mathias, O. and Chon, K.H. (2003) ‘Atrial fibrillation detection using an iPhone 4S’, IEEE Transactions on Biomedical Engineering, Vol. 60, No. 1, pp.203–206.
+[64] Pan, J. and Tompkins, W. (1985) ‘A real-time QRS detection algorithm’, IEEE Transactions on Biomedical Engineering, Vol. 32, No. 3, pp.230–236.
+[65]Montavon, B., Ergezer, M., Lozovyy, P., Venkatesan, A. and Simon, D. (2012) ‘Adaptive filtering for detecting myocardial infarction using noninvasive conducting polymer sensors’, IASTED Conference on Image and Signal Processing in Health Care and Technology, Baltimore.
+[66] Reeves, C.R. (1995) ‘A genetic algorithm for flowshop sequencing’, Computers & Operations Research, Vol. 22, No. 1, pp.5–13.
+[67] Dash, S., Raeder, E., Merchant, S. and Chon, K. (2009b) ‘A statistical approach for accurate detection of atrial fibrillation and flutter’, Computers in Cardiology, Vol. 36, pp.137−140, Park City, UT.
+[68] F. Javier Payan Somet (2014) 'Fundamentos de la Teoría de la Información', PRINCIPIOS DE COMUNICACIONES DIGITALES, pp. 339-341
+[69]Storn, R. and Price, K. (1997) ‘Differential evolution – a simple and efficient heuristic for global optimization over continuous spaces’, Journal of Global Optimization, Vol. 11, No. 4, pp.341–359.
+[70] https://docs.microsoft.com/es-es/azure/machine-learning/machine-learning-algorithm-choice
+
